@@ -12,7 +12,34 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+  
+  
+ 
 
+  //the sky
+  fill(107, 156, 181)
+  ellipse(250,12,550,100)
+
+// The tsunami
+  fill (200, 180, 222);
+  ellipse(210,200,200,300)
+
+   //the halo
+  fill(127, 115, 186)
+  ellipse(209,329, 80, 50)
+
+//waves
+fill(203, 229, 242)
+ellipse(67,220,100,105)
+  line(6,308,341,400)
+
+  //the sea 1
+  fill(107, 90, 76)
+  triangle(57,343,-3,349,87,400)
+
+  //triangle 2
+  fill(172, 214, 242);// the land
+  triangle(20,303,390,335,350,390);//the sea
   
 
 }
@@ -32,6 +59,7 @@ void mousePressed(){
   var myText = "x: " + mouseX + "\ny: " + mouseY;
   text(myText, mouseX + 15, mouseY);
   console.log(myText);
+
 }
 
 //🟡Key Pressed Procedure - Runs When Keyboard Key is Pressed
@@ -51,5 +79,7 @@ void keyPressed(){
     fillG = random(100,255);
     fillB = 0;
   }
+
+
 }
 
